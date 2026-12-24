@@ -87,7 +87,7 @@ async function main() {
     console.log('\nlive -> ' + live.length);
     live.sort((a, b) => (a.name > b.name ? 1 : -1));
   }
-  const L = ['#EXTM3U'];
+  const L = ['#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"'];
   for (const [name, id, slug] of SPORTS) {
     L.push(`#EXTINF:-1 tvg-id="${id}" tvg-name="${name}" group-title="Sports Live",${name}`);
     L.push(`http://127.0.0.1:${LOCAL_PORT}/live/${slug}.m3u8`);
