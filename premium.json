@@ -1,0 +1,582 @@
+[
+ {
+  "name": "antenna tv",
+  "id": "Antenna.TV.us2",
+  "dl": 283
+ },
+ {
+  "name": "amc",
+  "id": "AMC+.us2",
+  "dl": 303
+ },
+ {
+  "name": "animal planet",
+  "id": "Animal.Planet.HD.us2",
+  "dl": 304
+ },
+ {
+  "name": "acc network",
+  "id": "ACC.Network.us2",
+  "dl": 664
+ },
+ {
+  "name": "axs tv",
+  "id": "AXS.TV.us2",
+  "dl": 742
+ },
+ {
+  "name": "altitude sports",
+  "id": "Altitude.Sports.us2",
+  "dl": 923
+ },
+ {
+  "name": "bein sports en espaåol",
+  "id": "beIN.Sports.En.EspaÃ±ol.HD.us2",
+  "dl": 372
+ },
+ {
+  "name": "boomerang",
+  "id": "Boomerang.us2",
+  "dl": 648
+ },
+ {
+  "name": "bbc america (bbca)",
+  "id": "BBC.America.HD.us2",
+  "dl": 305
+ },
+ {
+  "name": "bet",
+  "id": "BET.HD.(Pacific).us2",
+  "dl": 306
+ },
+ {
+  "name": "bravo",
+  "id": "Bravo.(Pacific).us2",
+  "dl": 307
+ },
+ {
+  "name": "big ten network",
+  "id": "Big.Ten.Network.HD.us2",
+  "dl": 397
+ },
+ {
+  "name": "court tv",
+  "id": "Court.TV.us2",
+  "dl": 281
+ },
+ {
+  "name": "cw",
+  "id": "CW.us2",
+  "dl": 300
+ },
+ {
+  "name": "cnbc",
+  "id": "CNBC.HD.us2",
+  "dl": 309
+ },
+ {
+  "name": "comedy central",
+  "id": "Comedy.Central.HD.(Pacific).us2",
+  "dl": 310
+ },
+ {
+  "name": "cartoon network",
+  "id": "Cartoon.Network.HD.us2",
+  "dl": 339
+ },
+ {
+  "name": "cnn",
+  "id": "CNN.HD.us2",
+  "dl": 345
+ },
+ {
+  "name": "cinemax",
+  "id": "Cinemax.(Pacific).us2",
+  "dl": 374
+ },
+ {
+  "name": "cbs sports network (cbssn)",
+  "id": "CBS.Sports.Network.HD.us2",
+  "dl": 308
+ },
+ {
+  "name": "cozi tv",
+  "id": "COZI.TV.us2",
+  "dl": 748
+ },
+ {
+  "name": "cmt",
+  "id": "CMT.HD.us2",
+  "dl": 647
+ },
+ {
+  "name": "comet",
+  "id": "Comet.us2",
+  "dl": 696
+ },
+ {
+  "name": "cooking channel",
+  "id": "Cooking.Channel.HD.us2",
+  "dl": 697
+ },
+ {
+  "name": "cleo tv",
+  "id": "Cleo.TV.HD.us2",
+  "dl": 715
+ },
+ {
+  "name": "cbs sports golazo",
+  "id": "CBS.Sports.Golazo.Network.us2",
+  "dl": 910
+ },
+ {
+  "name": "discovery life channel",
+  "id": "Discovery.Life.Channel.us2",
+  "dl": 311
+ },
+ {
+  "name": "disney channel",
+  "id": "Disney.Channel.HD.us2",
+  "dl": 312
+ },
+ {
+  "name": "discovery channel",
+  "id": "Discovery.Channel.HD.us2",
+  "dl": 313
+ },
+ {
+  "name": "disney xd",
+  "id": "Disney.XD.HD.(Pacific).us2",
+  "dl": 314
+ },
+ {
+  "name": "destination america",
+  "id": "Destination.America.HD.us2",
+  "dl": 651
+ },
+ {
+  "name": "espn",
+  "id": "ESPN.HD.us2",
+  "dl": 44
+ },
+ {
+  "name": "espn2",
+  "id": "ESPN2.(Alternate).us2",
+  "dl": 45
+ },
+ {
+  "name": "espnu",
+  "id": "ESPNU.HD.us2",
+  "dl": 316
+ },
+ {
+  "name": "espn deportes",
+  "id": "ESPN.Deportes.HD.us2",
+  "dl": 375
+ },
+ {
+  "name": "espnews",
+  "id": "ESPNEWS.HD.us2",
+  "dl": 288
+ },
+ {
+  "name": "e! entertainment television",
+  "id": "E!.Entertainment.Television.HD.us2",
+  "dl": 315
+ },
+ {
+  "name": "fox soccer plus",
+  "id": "Fox.Soccer.Plus.HD.us2",
+  "dl": 756
+ },
+ {
+  "name": "fox deportes",
+  "id": "Fox.Deportes.HD.us2",
+  "dl": 643
+ },
+ {
+  "name": "fight network",
+  "id": "Fight.Network.us2",
+  "dl": 757
+ },
+ {
+  "name": "fox business",
+  "id": "Fox.Business.HD.us2",
+  "dl": 297
+ },
+ {
+  "name": "fx",
+  "id": "FX.HD.us2",
+  "dl": 317
+ },
+ {
+  "name": "fxx",
+  "id": "FXX.HD.(Pacific).us2",
+  "dl": 298
+ },
+ {
+  "name": "freeform",
+  "id": "Freeform.HD.us2",
+  "dl": 301
+ },
+ {
+  "name": "fx movie channel",
+  "id": "FX.Movie.Channel.HD.us2",
+  "dl": 381
+ },
+ {
+  "name": "golf channel",
+  "id": "Golf.Channel.HD.us2",
+  "dl": 318
+ },
+ {
+  "name": "game show network",
+  "id": "Game.Show.Network.HD.us2",
+  "dl": 319
+ },
+ {
+  "name": "great american family channel (gac)",
+  "id": "Great.American.Family.HD.us2",
+  "dl": 699
+ },
+ {
+  "name": "grit channel",
+  "id": "Grit.us2",
+  "dl": 752
+ },
+ {
+  "name": "hbo",
+  "id": "HBO.(Pacific).us2",
+  "dl": 321
+ },
+ {
+  "name": "hbo2",
+  "id": "HBO2.HD.us2",
+  "dl": 689
+ },
+ {
+  "name": "hbo comedy",
+  "id": "HBO.Comedy.HD.us2",
+  "dl": 690
+ },
+ {
+  "name": "hbo latino",
+  "id": "HBO.Latino.HD.us2",
+  "dl": 692
+ },
+ {
+  "name": "hbo signature",
+  "id": "HBO.Signature.HD.us2",
+  "dl": 693
+ },
+ {
+  "name": "hbo zone",
+  "id": "HBO.Zone.HD.us2",
+  "dl": 694
+ },
+ {
+  "name": "history",
+  "id": "History.HD.us2",
+  "dl": 322
+ },
+ {
+  "name": "investigation discovery",
+  "id": "Investigation.Discovery.HD.(Pacific).us2",
+  "dl": 324
+ },
+ {
+  "name": "lifetime network",
+  "id": "Lifetime.HD.us2",
+  "dl": 326
+ },
+ {
+  "name": "ms now",
+  "id": "MS.NOW.HD.us2",
+  "dl": 327
+ },
+ {
+  "name": "magnolia network",
+  "id": "Magnolia.Network.HD.us2",
+  "dl": 299
+ },
+ {
+  "name": "marquee sports network",
+  "id": "Marquee.Sports.Network.HD.us2",
+  "dl": 770
+ },
+ {
+  "name": "mlb network",
+  "id": "MLB.Network.HD.us2",
+  "dl": 399
+ },
+ {
+  "name": "monumental sports network",
+  "id": "Monumental.Sports.Network.HD.us2",
+  "dl": 778
+ },
+ {
+  "name": "nhl network",
+  "id": "NHL.Network.HD.us2",
+  "dl": 663
+ },
+ {
+  "name": "nfl redzone",
+  "id": "NFL.RedZone.HD.us2",
+  "dl": 667
+ },
+ {
+  "name": "nba tv",
+  "id": "NBA.TV.HD.us2",
+  "dl": 404
+ },
+ {
+  "name": "nbc sports philadelphia",
+  "id": "NBC.Sports.Philadelphia.HD.us2",
+  "dl": 777
+ },
+ {
+  "name": "nfl network",
+  "id": "NFL.Network.HD.us2",
+  "dl": 405
+ },
+ {
+  "name": "nbc sports bay area",
+  "id": "NBC.Sports.Bay.Area.HD.us2",
+  "dl": 753
+ },
+ {
+  "name": "nbc sports boston",
+  "id": "NBC.Sports.Boston.HD.us2",
+  "dl": 754
+ },
+ {
+  "name": "newsnation",
+  "id": "NewsNation.us2",
+  "dl": 292
+ },
+ {
+  "name": "national geographic (ngc)",
+  "id": "National.Geographic.HD.us2",
+  "dl": 328
+ },
+ {
+  "name": "nick jr",
+  "id": "Nick.Jr.HD.us2",
+  "dl": 329
+ },
+ {
+  "name": "nicktoons",
+  "id": "Nicktoons.us2",
+  "dl": 649
+ },
+ {
+  "name": "oprah winfrey network (own)",
+  "id": "Oprah.Winfrey.Network.(Pacific.A.Feed).us2",
+  "dl": 331
+ },
+ {
+  "name": "oxygen true crime",
+  "id": "Oxygen.True.Crime.HD.us2",
+  "dl": 332
+ },
+ {
+  "name": "outdoor channel",
+  "id": "Outdoor.Channel.HD.us2",
+  "dl": 848
+ },
+ {
+  "name": "paramount network",
+  "id": "Paramount.Network.HD.us2",
+  "dl": 334
+ },
+ {
+  "name": "starz cinema",
+  "id": "Starz.Cinema.HD.us2",
+  "dl": 970
+ },
+ {
+  "name": "starz comedy",
+  "id": "Starz.Comedy.HD.us2",
+  "dl": 971
+ },
+ {
+  "name": "starz edge",
+  "id": "Starz.Edge.HD.us2",
+  "dl": 972
+ },
+ {
+  "name": "starz in black",
+  "id": "Starz.in.Black.HD.us2",
+  "dl": 973
+ },
+ {
+  "name": "starz encore",
+  "id": "Starz.Encore.HD.us2",
+  "dl": 975
+ },
+ {
+  "name": "starz encore action",
+  "id": "Starz.Encore.Action.HD.us2",
+  "dl": 976
+ },
+ {
+  "name": "starz encore black",
+  "id": "Starz.Encore.Black.us2",
+  "dl": 977
+ },
+ {
+  "name": "starz encore classic",
+  "id": "Starz.Encore.Classic.us2",
+  "dl": 978
+ },
+ {
+  "name": "starz encore family",
+  "id": "Starz.Encore.Family.SD.us2",
+  "dl": 979
+ },
+ {
+  "name": "starz encore suspense",
+  "id": "Starz.Encore.Suspense.us2",
+  "dl": 980
+ },
+ {
+  "name": "starz encore westerns",
+  "id": "Starz.Encore.Westerns.SD.us2",
+  "dl": 981
+ },
+ {
+  "name": "sec network",
+  "id": "SEC.Network.HD.us2",
+  "dl": 385
+ },
+ {
+  "name": "science channel",
+  "id": "Science.Channel.HD.us2",
+  "dl": 294
+ },
+ {
+  "name": "starz",
+  "id": "Starz.HD.us2",
+  "dl": 335
+ },
+ {
+  "name": "syfy",
+  "id": "Syfy.HD.(Pacific).us2",
+  "dl": 373
+ },
+ {
+  "name": "smithsonian channel",
+  "id": "Smithsonian.HD.Network.us2",
+  "dl": 603
+ },
+ {
+  "name": "showtime showcase",
+  "id": "Showtime.Showcase.HD.us2",
+  "dl": 793
+ },
+ {
+  "name": "showtime extreme",
+  "id": "Showtime.Extreme.HD.us2",
+  "dl": 794
+ },
+ {
+  "name": "showtime next (sho next)",
+  "id": "Showtime.Next.HD.us2",
+  "dl": 796
+ },
+ {
+  "name": "showtime women",
+  "id": "Showtime.Women.HD.us2",
+  "dl": 797
+ },
+ {
+  "name": "space city home network",
+  "id": "Space.City.Home.Network.HD.us2",
+  "dl": 921
+ },
+ {
+  "name": "sportsnet pittsburgh",
+  "id": "SportsNet.Pittsburgh.HD.us2",
+  "dl": 922
+ },
+ {
+  "name": "tennis channel",
+  "id": "Tennis.Channel.HD.us2",
+  "dl": 40
+ },
+ {
+  "name": "tudn",
+  "id": "TUDN.us2",
+  "dl": 66
+ },
+ {
+  "name": "tbs",
+  "id": "TBS.HD.(Pacific).us2",
+  "dl": 336
+ },
+ {
+  "name": "tlc",
+  "id": "TLC.HD.(Pacific).us2",
+  "dl": 337
+ },
+ {
+  "name": "tnt",
+  "id": "TNT.HD.(Pacific).us2",
+  "dl": 338
+ },
+ {
+  "name": "trutv",
+  "id": "truTV.HD.(Pacific).us2",
+  "dl": 341
+ },
+ {
+  "name": "the weather channel",
+  "id": "The.Weather.Channel.HD.us2",
+  "dl": 394
+ },
+ {
+  "name": "tv one",
+  "id": "TV.ONE.HD.us2",
+  "dl": 660
+ },
+ {
+  "name": "rfd tv",
+  "id": "RFD.TV.HD.us2",
+  "dl": 709
+ },
+ {
+  "name": "usa network",
+  "id": "USA.Network.HD.us2",
+  "dl": 343
+ },
+ {
+  "name": "univision",
+  "id": "Univision.Network.(Pacific).us2",
+  "dl": 132
+ },
+ {
+  "name": "unimas",
+  "id": "UniMas.us2",
+  "dl": 133
+ },
+ {
+  "name": "vh1",
+  "id": "VH1.HD.us2",
+  "dl": 344
+ },
+ {
+  "name": "willow cricket",
+  "id": "Willow.Cricket.HD.us2",
+  "dl": 346
+ },
+ {
+  "name": "wwe network",
+  "id": "WWE.Network.us2",
+  "dl": 376
+ },
+ {
+  "name": "yes network",
+  "id": "Yes.Network.us2",
+  "dl": 763
+ }
+]

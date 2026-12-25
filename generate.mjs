@@ -127,6 +127,17 @@ async function main() {
     fs.writeFileSync(prevPath, live.map(c => c.url).join('\n') + '\n');
   }
   const L = ['#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"'];
+  const PROXY_PORT = process.env.DLPORT || '7860';
+  const DL_BASE = process.env.DLBL || 'https://dlstreams.pk/';
+  const pretty = id => id.replace(/\.us2$/, '').split('.').map(w => /^[A-Z0-9]{2,}$/.test(w) ? w : w[0].toUpperCase() + w.slice(1)).join(' ').replace(/\s+/g, ' ');
+  let prem = [];
+  try { prem = JSON.parse(fs.readFileSync(new URL('./premium.json', import.meta.url), 'utf8')); } catch (e) { console.log('premium.json missing: ' + e.message); }
+  for (const r of prem) {
+    const nm = pretty(r.id);
+    L.push(`#EXTINF:-1 tvg-id="${r.id}" tvg-name="${nm}" group-title="Premium HD",${nm}`);
+    L.push(`http://127.0.0.1:${PROXY_PORT}/proxy/hls/manifest.m3u8?d=${encodeURIComponent(DL_BASE.replace(/\/$/, '') + '/watch.php?id=' + r.dl)}`);
+  }
+  console.log('premium rows: ' + prem.length);
   for (const [name, id, slug] of SPORTS) {
     L.push(`#EXTINF:-1 tvg-id="${id}" tvg-name="${name}" group-title="Sports Live",${name}`);
     L.push(`http://127.0.0.1:${LOCAL_PORT}/live/${slug}.m3u8`);
