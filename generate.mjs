@@ -23,6 +23,21 @@ const LOCAL_PORT = process.env.TVPORT || 8788;
 
 const FOREIGN = /(spanish|espa[nñ]ol|german|french|hindi|urdu|arabic|chinese|korean|japanese|russian|portuguese|italian|polish|turkish|greek|vietnamese|tagalog|filipino|persian|farsi|bengali|punjabi|tamil|telugu|gujarati|marathi|thai|indonesian|dutch|swedish|norwegian|danish|finnish|czech|slovak|hungarian|romanian|bulgarian|croatian|serbian|bosnian|albanian|hebrew|amharic|swahili|somali|hong|kando|desi|bollywood)/i;
 
+const EPG_ID_URL = 'https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz';
+const norm = s => s.toLowerCase().replace(/\(.*?\)/g, '').replace(/\[.*?\]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+const strip = s => norm(s).replace(/\s(channel|hd|sd)$/, '').replace(/\b(hd|sd)\b/g, '').replace(/\s+/g, ' ').trim();
+async function buildEpgNameMap() {
+  try {
+    const buf = Buffer.from(await (await fetch(EPG_ID_URL, { headers: { 'User-Agent': 'Mozilla/5.0' } })).arrayBuffer());
+    const zlib = await import('zlib');
+    const ids = new Set([...zlib.gunzipSync(buf).toString('utf8').matchAll(/<channel id="([^"]+\.us2)"/g)].map(m => m[1]));
+    const map = new Map();
+    for (const id of ids) { const base = id.replace(/\.us2$/, ''); map.set(norm(base), id); map.set(strip(base), id); }
+    console.log('epg map built: ' + ids.size + ' ids');
+    return map;
+  } catch (e) { console.log('epg map build FAILED: ' + e.message); return new Map(); }
+}
+
 function parse(text) {
   const lines = text.split(/\r?\n/);
   const out = [];
@@ -73,6 +88,16 @@ async function main() {
     return true;
   });
   console.log('deduped/filtered -> ' + ch.length);
+  const epgMap = await buildEpgNameMap();
+  if (epgMap.size) {
+    let remapped = 0;
+    for (const c of ch) {
+      if (c.id && c.id.endsWith('.us2')) continue;
+      const hit = epgMap.get(norm(c.name)) || epgMap.get(strip(c.name));
+      if (hit) { c.id = hit; remapped++; }
+    }
+    console.log('tvg-ids aligned to epg: ' + remapped);
+  }
   let live = ch;
   if (PROBE) {
     const queue = [...ch]; live = [];
