@@ -111,6 +111,20 @@ async function main() {
     await Promise.all(workers);
     console.log('\nlive -> ' + live.length);
     live.sort((a, b) => (a.name > b.name ? 1 : -1));
+    const prevPath = 'out/prev.txt';
+    let prev = null;
+    try { prev = new Set(fs.readFileSync(prevPath, 'utf8').split('\n').filter(Boolean)); } catch {}
+    if (prev && prev.size) {
+      const kept = live.filter(c => prev.has(c.url));
+      console.log('strict (passed previous run too) -> ' + kept.length);
+      if (kept.length >= 150) {
+        const dead = prev.size - kept.length;
+        console.log('dropped since last probe: ' + dead);
+        live = kept;
+      } else console.log('intersection too small, ignoring prev');
+    }
+    fs.mkdirSync('out', { recursive: true });
+    fs.writeFileSync(prevPath, live.map(c => c.url).join('\n') + '\n');
   }
   const L = ['#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz"'];
   for (const [name, id, slug] of SPORTS) {
