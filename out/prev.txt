@@ -163,7 +163,6 @@ https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8
 http://138.59.177.78:9999/play/a0gg/index.m3u8
 https://oan-plus-tcl.amagi.tv/playlist.m3u8
 https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8
-https://5d12bc59c4748.streamlock.net/redirect/ocnbroadcasting.com/ocnbroadcasting2?type=m3u8
 http://23.237.104.106:8080/USA_OWN/index.m3u8
 https://oitnhls.wns.live/hls/stream.m3u8
 https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
